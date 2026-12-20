@@ -118,3 +118,7 @@ Savanna Sentinel uses public Snapshot Serengeti data and derived environmental f
 - `docs/gemma-4-finetuning-guide.md`
 
 The demo stream is historical public camera-trap data, not a live current animal-presence feed.
+
+## License
+
+The original application code and documentation by Alfaxad Eyembe are licensed under [MIT + No Claude (MITNC-1.0)](LICENSE). Snapshot Serengeti data, imagery, models, and other third-party materials are governed by their respective terms.
